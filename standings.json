@@ -3,12 +3,12 @@
     "rank": 1,
     "name": "Rangers",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-    "played": 18,
-    "won": 14,
+    "played": 19,
+    "won": 15,
     "drawn": 3,
     "lost": 1,
-    "gd": 22,
-    "points": 45,
+    "gd": 25,
+    "points": 48,
     "form": ""
   },
   {
@@ -135,11 +135,11 @@
     "rank": 12,
     "name": "Kilmarnock",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-    "played": 19,
+    "played": 20,
     "won": 5,
     "drawn": 3,
-    "lost": 11,
-    "gd": -14,
+    "lost": 12,
+    "gd": -17,
     "points": 18,
     "form": ""
   }
